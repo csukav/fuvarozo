@@ -216,6 +216,17 @@ export default function Home() {
             ))}
           </div>
         </section>
+        <section className="space-y-12">
+          <h2 className="text-3xl font-semibold text-white">Kapcsolat</h2>
+          <div className="kapcsolat flex flex-col gap-6">
+            <a href="tel:+3612345678" className="text-lg font-medium text-blue-300 hover:underline">
+              Telefon: +36 1 234 5678
+            </a>
+            <a href="mailto:info@asd.com" className="text-lg font-medium text-blue-300 hover:underline">
+              Email: info@asd.com
+            </a>
+          </div>
+        </section>
       </main>
 
       <footer className="border-t border-white/10 bg-slate-950/80">
